@@ -24,4 +24,16 @@ Zukünftige Pläne / Ideen für bobbycar4you:
 * Autonomous Control (mal schauen . . .)
 
 
+---
+
+Potential Future input methods over REST API
+
+> Android app, gyroscrope for left / right steering, buttons for break and speed
+> web app to allow WASD control
+> XBOS / PS Controller
+> VR App - Add Camera to front of bobbycar, live stream that to a VR Headset and allow input with controllers
+* with internet exposed API (maybe password / key protected or smt) to allow control globably, imagine someone in germany first person controling the bobby car 
+> Autonomous Control (Maybe Diploma thesis for someone?)
+
+
 
