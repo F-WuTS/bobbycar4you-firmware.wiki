@@ -23,6 +23,8 @@ Zukünftige Pläne / Ideen für bobbycar4you:
 > Optional: Bobbycar könnte auch selbst als Airlab-Hotspot fungieren
 * Autonomous Control (mal schauen . . .)
 
+> Waterproof electronics (allowing driving through rain/wet terrain)
+* Snowplow attachement would be so so so funny xD
 
 ---
 
